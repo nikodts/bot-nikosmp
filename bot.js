@@ -2,8 +2,8 @@ const mineflayer = require('mineflayer')
 
 function buatBot() {
   const bot = mineflayer.createBot({
-    host: 'nikosmp.mcsh.gg',
-    port: 25565,
+    host: 'nikodts.playserver.pro',
+    port: 19132,
     username: 'nikoSMP_BOT',
     version: false,
     auth: 'offline'
